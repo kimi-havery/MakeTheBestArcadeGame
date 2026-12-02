@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARFORGE — Neon Salvage Run</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05020e;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  canvas {
+    display: block;
+    flex-shrink: 0;
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    background: #070312;
+  }
+  p.hint {
+    color: #9aa7c7;
+    font-size: 13px;
+    margin: 10px 0 0;
+    text-align: center;
+  }
+  body.shot p.hint {
+    display: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<p class="hint">Move: arrows / WASD / mouse &middot; Fire: automatic &middot; Nova: X or click when the forge is full &middot; P pause &middot; M mute</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
